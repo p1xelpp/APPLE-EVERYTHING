@@ -5,6 +5,7 @@ chrome.storage.sync.get(["enabled"], (result) => {
 });
 
 function main() {
+  console.log("i have a dih :)")
   if (window.__photoLinkPatchInjected) return;
   window.__photoLinkPatchInjected = true;
 
