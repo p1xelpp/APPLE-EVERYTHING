@@ -6,6 +6,7 @@ chrome.storage.sync.get(["enabled"], (result) => {
 
 function main() {
   console.log("i have a dih :)")
+  alert("appleeverything is now apple-ing the website pictures :D")
   if (window.__photoLinkPatchInjected) return;
   window.__photoLinkPatchInjected = true;
 
